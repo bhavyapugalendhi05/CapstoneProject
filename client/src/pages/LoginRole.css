@@ -1,0 +1,26 @@
+.login-back-selection {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 15px;
+  color: #43805a;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-back-selection:hover {
+  color: #155e37;
+  text-decoration: underline;
+}
+
+.login-role-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.login-role-title svg {
+  flex: 0 0 auto;
+  color: #21814d;
+}

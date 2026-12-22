@@ -1,0 +1,119 @@
+.report-image-empty {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  color: #84938a;
+  font-size: 12px;
+}
+
+.report-image-gallery {
+  margin-top: 12px;
+}
+
+.report-image-status {
+  margin: 0 0 8px;
+  color: #607568;
+  font-size: 12px;
+}
+
+.report-image-status.error {
+  color: #a53d3d;
+}
+
+.report-image-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 8px;
+}
+
+.report-image-thumbnail,
+.report-image-unavailable {
+  display: grid;
+  min-width: 0;
+  aspect-ratio: 1;
+  place-items: center;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #dfeae2;
+  border-radius: 10px;
+  background: #f5faf6;
+}
+
+.report-image-thumbnail {
+  cursor: zoom-in;
+}
+
+.report-image-thumbnail:focus-visible,
+.report-image-lightbox-close:focus-visible {
+  outline: 3px solid #70b887;
+  outline-offset: 2px;
+}
+
+.report-image-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 160ms ease;
+}
+
+.report-image-thumbnail:hover img {
+  transform: scale(1.05);
+}
+
+.report-image-unavailable {
+  align-content: center;
+  gap: 5px;
+  color: #84938a;
+  font-size: 10px;
+  text-align: center;
+}
+
+.report-image-lightbox {
+  position: fixed;
+  z-index: 1200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(11, 27, 18, 0.82);
+}
+
+.report-image-lightbox-content {
+  position: relative;
+  display: grid;
+  max-width: min(1100px, 96vw);
+  max-height: 92vh;
+  place-items: center;
+}
+
+.report-image-lightbox-content > img {
+  display: block;
+  max-width: 100%;
+  max-height: 88vh;
+  border-radius: 12px;
+  object-fit: contain;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.4);
+}
+
+.report-image-lightbox-close {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(13, 35, 22, 0.8);
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .report-image-gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  }
+}

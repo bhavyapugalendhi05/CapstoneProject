@@ -1,0 +1,151 @@
+.login-selection-page {
+  display: grid;
+  min-height: calc(100vh - 40px);
+  align-content: center;
+  justify-items: center;
+  padding: clamp(32px, 7vw, 78px) 20px;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(181, 228, 193, 0.38), transparent 34%),
+    linear-gradient(135deg, #f8fcf8 0%, #edf7ef 100%);
+  color: #183b2b;
+}
+
+.login-selection-heading {
+  max-width: 650px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.login-selection-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 29px;
+  color: #1d7145;
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.login-selection-heading .welcome-tag {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 9px;
+}
+
+.login-selection-heading h1 {
+  margin: 0;
+  color: #173d2b;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(30px, 5vw, 42px);
+  letter-spacing: -0.035em;
+}
+
+.login-selection-heading > p {
+  max-width: 510px;
+  margin: 10px auto 0;
+  color: #718579;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.login-selection-options {
+  display: grid;
+  width: min(760px, 100%);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.login-selection-card {
+  display: flex;
+  min-height: 138px;
+  align-items: center;
+  gap: 15px;
+  padding: 21px;
+  border: 1px solid #dfece2;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 35px rgba(27, 74, 45, 0.07);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.login-selection-card:hover,
+.login-selection-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: #9dcfac;
+  box-shadow: 0 18px 40px rgba(27, 74, 45, 0.12);
+  outline: none;
+}
+
+.login-selection-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 15px;
+  background: #e8f6eb;
+  color: #23804c;
+}
+
+.login-selection-card.admin .login-selection-icon {
+  background: #eaf0fb;
+  color: #416ca8;
+}
+
+.login-selection-card-copy {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+}
+
+.login-selection-card-copy strong {
+  color: #204532;
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+}
+
+.login-selection-card-copy small {
+  color: #75867b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.login-selection-card > svg {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: #568166;
+}
+
+.login-selection-back {
+  margin-top: 24px;
+  color: #39734f;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-selection-back:hover {
+  color: #155e37;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .login-selection-page {
+    min-height: calc(100vh - 72px);
+    padding: 36px 17px;
+  }
+
+  .login-selection-options {
+    max-width: 430px;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .login-selection-card {
+    min-height: 112px;
+    padding: 17px;
+  }
+}

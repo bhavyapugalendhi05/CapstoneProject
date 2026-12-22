@@ -1,0 +1,135 @@
+.municipality-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-image: linear-gradient(
+rgba(0, 40, 20, 0.35),
+rgba(0, 40, 20, 0.35)
+), url("/backgrounds/municipality-bg.jpg");
+
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.municipality-page h1 {
+  color: #FFFFFF;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.municipality-page > p {
+  color: #FFFFFF;
+  font-size: 17px;
+}
+.municipality-page input {
+  width: 90%;
+  max-width: 500px;
+  padding: 15px;
+  margin: 20px 10px;
+  border: 2px solid #80cbc4;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.municipality-page input:focus {
+  border-color: #00897b;
+  box-shadow: 0 0 8px rgba(0, 137, 123, 0.25);
+}
+.municipality-page button {
+  padding: 13px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #00897b, #00695c);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.municipality-page button:hover {
+  background: linear-gradient(135deg, #26a69a, #00897b);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 105, 92, 0.25);
+}
+.municipality-page > div {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+  text-align: left;
+}
+
+.municipality-page h2 {
+  color: #00796b;
+  text-align: center;
+}
+
+.municipality-page h3 {
+  color: #00695c;
+}
+
+.municipality-page a {
+  color: #00897b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.municipality-page a:hover {
+  text-decoration: underline;
+}
+
+.municipality-page {
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.municipality-page h1 {
+  font-size: clamp(32px, 4vw, 36px);
+  line-height: 1.2;
+}
+
+.municipality-page > p {
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.municipality-page h2 {
+  font-size: 25px;
+}
+
+.municipality-page h3 {
+  font-size: 20px;
+}
+
+.municipality-page input,
+.municipality-page button {
+  font-size: 17px;
+}
+
+@media (max-width: 600px) {
+  .municipality-page h1 {
+    font-size: 32px;
+  }
+
+  .municipality-page > p {
+    font-size: 16px;
+  }
+
+  .municipality-page h2 {
+    font-size: 23px;
+  }
+
+  .municipality-page input,
+  .municipality-page button {
+    font-size: 16px;
+  }
+}
