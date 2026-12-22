@@ -25,7 +25,7 @@ function Login({ role = "user" }) {
   setError("");
 
   try {
-    const data = await apiRequest("http://localhost:5000/api/auth/login", {
+    const data = await apiRequest("https://ecotrack-backend-cq88.onrender.com/api/auth/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"

@@ -29,7 +29,7 @@ import FeedbackManagement from "./FeedbackManagement";
 import ReportImageGallery from "../components/ReportImageGallery";
 import ReportStatusPieChart from "../components/ReportStatusPieChart";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecotrack-backend-cq88.onrender.com/api";
 const categories = ["Reported", "In Progress", "Collected"];
 
 const displayStatus = (status) => {

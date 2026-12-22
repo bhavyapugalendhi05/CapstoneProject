@@ -3,7 +3,7 @@ import { Image, X } from "lucide-react";
 import { useLanguage } from "../i18n/useLanguage";
 import "./ReportImageGallery.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://ecotrack-backend-cq88.onrender.com/api";
 
 function ReportImageGallery({ reportId, images = [], emptyMessage }) {
   const { t, localizeMessage } = useLanguage();

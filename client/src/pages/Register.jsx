@@ -24,7 +24,7 @@ function Register() {
   setError("");
 
   try {
-    await apiRequest("http://localhost:5000/api/auth/register", {
+    await apiRequest("https://ecotrack-backend-cq88.onrender.com/api/auth/register", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"

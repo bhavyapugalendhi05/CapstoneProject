@@ -91,7 +91,7 @@ function ReportGarbage() {
 
     setSubmitting(true);
     try {
-      await apiRequest("http://localhost:5000/api/reports", {
+      await apiRequest("https://ecotrack-backend-cq88.onrender.com/api/reports", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`
