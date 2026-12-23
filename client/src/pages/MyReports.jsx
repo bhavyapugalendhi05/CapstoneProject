@@ -81,7 +81,7 @@ function MyReports() {
   const requestReports = useCallback(async () => {
     const token = localStorage.getItem("token");
     const data = await apiRequest(
-      "https://ecotrack-backend-cq88.onrender.com/api/reports/my-reports",
+      "/api/reports/my-reports",
       {
         headers: token ? { Authorization: `Bearer ${token}` } : {}
       }

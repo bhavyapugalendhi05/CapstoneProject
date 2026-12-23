@@ -16,7 +16,7 @@ const searchAuthorityByLocation = async (searchLocation) => {
     setMessage({ key: "municipality.searching" });
 
     const data = await apiRequest(
-      `https://ecotrack-backend-cq88.onrender.com/api/authorities/search?location=${encodeURIComponent(searchLocation)}`
+      `/api/authorities/search?location=${encodeURIComponent(searchLocation)}`
     );
 
     if (Array.isArray(data) && data.length === 1) {
@@ -46,7 +46,7 @@ const getCurrentLocation = () => {
 
       setCoordinates({ latitude, longitude });
       apiRequest(
-  `https://ecotrack-backend-cq88.onrender.com/api/location/reverse?latitude=${latitude}&longitude=${longitude}`
+  `/api/location/reverse?latitude=${latitude}&longitude=${longitude}`
 )
   .then(async (data) => {
     if (data.displayName) {
@@ -61,7 +61,7 @@ const getCurrentLocation = () => {
 setLocation(detectedPlace);
 if (detectedPlace) {
   const authorities = await apiRequest(
-    `https://ecotrack-backend-cq88.onrender.com/api/authorities/search?location=${encodeURIComponent(detectedPlace)}`
+    `/api/authorities/search?location=${encodeURIComponent(detectedPlace)}`
   );
 
   const verifiedAuthority = authorities.find(

@@ -4,7 +4,7 @@ import { apiRequest } from "../api";
 import { useLanguage } from "../i18n/useLanguage";
 import "./Feedback.css";
 
-const API_URL = "https://ecotrack-backend-cq88.onrender.com/api";
+const API_URL = "/api";
 const categories = [
   "Website Experience",
   "Waste Collection",

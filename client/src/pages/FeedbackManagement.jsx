@@ -3,7 +3,7 @@ import { CalendarDays, MessageSquareText, Send, Star, UserRound } from "lucide-r
 import { apiRequest } from "../api";
 import { useLanguage } from "../i18n/useLanguage";
 
-const API_URL = "https://ecotrack-backend-cq88.onrender.com/api";
+const API_URL = "/api";
 
 const formatDate = (date, locale) => {
   const parsedDate = new Date(date);

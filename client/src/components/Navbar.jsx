@@ -22,7 +22,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { apiRequest } from "../api";
 import { useLanguage } from "../i18n/useLanguage";
 
-const API_URL = "https://ecotrack-backend-cq88.onrender.com/api";
+const API_URL = "/api";
 
 const formatNotificationDate = (date, locale) => {
   const parsedDate = new Date(date);
